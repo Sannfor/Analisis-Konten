@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node & Next.js (Untuk Frontend nanti)
+node_modules/
+.next/
+
+# Environment Variables
+.env
+
+# Data & Models
+*.csv
+*.pkl
