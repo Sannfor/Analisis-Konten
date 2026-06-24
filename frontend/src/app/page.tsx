@@ -167,18 +167,24 @@ export default function Dashboard() {
                     data={chartData}
                     cx="50%"
                     cy="50%"
-                    innerRadius={90}
-                    outerRadius={140}
+                    innerRadius={80}   /* Diperkecil sedikit agar ada ruang untuk garis */
+                    outerRadius={120}  /* Diperkecil agar tidak menabrak batas layar */
                     paddingAngle={5}
                     dataKey="value"
-                    label={({ name, percent }) => `${name} ${(percent * 100).toFixed(1)}%`}
+                    label={({ percent }) => `${(percent * 100).toFixed(1)}%`} /* Hanya tampilkan persentase */
+                    labelLine={true}   /* Tambahkan garis penghubung yang elegan */
                   >
                     {chartData.map((entry, index) => (
                       <Cell key={`cell-${index}`} fill={COLORS[entry.name as keyof typeof COLORS]} />
                     ))}
                   </Pie>
-                  <Tooltip formatter={(value: number) => [`${value} Komentar`, 'Jumlah']} />
-                  <Legend verticalAlign="bottom" height={36}/>
+                  {/* Tooltip yang lebih rapi saat di-hover */}
+                  <Tooltip 
+                    formatter={(value: number) => [`${value} Komentar`, 'Total']} 
+                    contentStyle={{ borderRadius: '10px', border: 'none', boxShadow: '0 4px 6px -1px rgb(0 0 0 / 0.1)' }}
+                  />
+                  {/* Legend dengan bentuk bulat yang modern */}
+                  <Legend verticalAlign="bottom" height={36} iconType="circle" />
                 </PieChart>
               </ResponsiveContainer>
             </div>
