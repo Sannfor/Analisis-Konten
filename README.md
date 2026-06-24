@@ -29,21 +29,31 @@ analisis-konten/
 │   └── package.json
 ├── data/                    # Dataset penyimpanan (.csv)
 └── README.md                # Dokumentasi Utama
+```
 
-🛠️ Cara Menjalankan Aplikasi Secara Lokal
+## 🛠️ Cara Menjalankan Aplikasi Secara Lokal
+
 1. Menjalankan Backend API (Python)
-Bash
+```text
 cd backend
-# Pastikan virtual environment (venv) sudah aktif
+```
+
+Pastikan virtual environment (venv) sudah aktif
+
+```text
 uvicorn app.main:app --reload
+```
+
 Backend berjalan pada pintu akses: http://localhost:8000
 
 2. Menjalankan Frontend Dasbor (Node.js)
 Buka terminal baru, lalu jalankan:
 
-Bash
+```text
 cd frontend
 npm run dev
+```
+
 Akses antarmuka visual dasbor pada browser: http://localhost:3000
 
 Proyek ini mendemonstrasikan kapabilitas integrasi model Natural Language Processing (NLP) tingkat industri ke dalam arsitektur web modern yang de-coupled.
