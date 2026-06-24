@@ -1,6 +1,6 @@
 # 🎭 AI Content Analytics Dashboard
 
-Sebuah sistem *Full-Stack Artificial Intelligence* modern yang dirancang untuk menganalisis sentimen dan emosi audiens secara mendalam pada konten video YouTube bergenre *social commentary* dan komedi (Studi Kasus: Channel LAWA). 
+Sebuah sistem *Full-Stack Artificial Intelligence* modern yang dirancang untuk menganalisis sentimen dan emosi audiens secara mendalam pada konten video YouTube bergenre *social commentary* dan komedi (Studi Kasus: Channel Eno Bening). 
 
 Sistem ini melampaui analisis sentimen biasa dengan menggunakan model *Deep Learning* (IndoBERT) yang mampu memahami konteks *slang* Indonesia, ironi, dan sarkasme dalam kolom komentar, serta mendesain ulang label psikologis agar sesuai dengan dinamika ulasan sosial.
 
